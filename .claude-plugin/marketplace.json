@@ -1,0 +1,11 @@
+{
+  "name": "crecer-con-dani",
+  "owner": { "name": "Crecer con Dani" },
+  "plugins": [
+    {
+      "name": "centro-operaciones-setter",
+      "source": "./",
+      "description": "Centro de Operaciones + setter de Instagram + estudio de mercado para cualquier negocio."
+    }
+  ]
+}

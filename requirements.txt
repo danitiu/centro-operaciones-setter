@@ -1,0 +1,6 @@
+faster-whisper
+scenedetect[opencv]
+opencv-python
+librosa
+shazamio
+yt-dlp
