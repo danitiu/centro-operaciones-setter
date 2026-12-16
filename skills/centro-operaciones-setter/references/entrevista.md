@@ -18,7 +18,7 @@ Reúne el contexto que necesitan el contenido (nicho y oferta, público objetivo
 8. ¿Dónde está hoy el cliente típico y a dónde quiere llegar?
 
 ## Bloque 3 · Contenido y lead magnet
-9. ¿Qué lead magnet entrega o puede entregar? (guía, clase, plantilla, documento). Debe dar valor gratis y terminar con intriga y la oferta de ayudar más (ver `estrategia-setting.md` y `metodo-cta.md`, acercamiento 1).
+9. ¿Va a entregar un lead magnet al inicio de la conversación (antes de invitar a la llamada)? ¿Cuál (video, guía, plantilla, clase) y dónde está el enlace? Explica que puede cambiarlo por video. ¿Qué lead magnet entrega o puede entregar? (guía, clase, plantilla, documento). Debe dar valor gratis y terminar con intriga y la oferta de ayudar más (ver `estrategia-setting.md` y `metodo-cta.md`, acercamiento 1).
 10. ¿Qué palabra clave usa o usará en los CTA ("comenta X", "escríbeme X")?
 11. ¿En qué nichos o mercados quiere el estudio de mercado? Para cada uno: nombre, palabras clave, 5 a 15 cuentas de referencia (competidores o creadores grandes del tema), país o idioma, y cada cuánto (diario o un día fijo).
 
