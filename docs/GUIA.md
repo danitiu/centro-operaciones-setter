@@ -119,6 +119,7 @@ No necesitas saber programar. A Claude le hablas normal, en español, y él hace
 - **Dile si esa palabra entrega un lead magnet o lleva a venta.**
   - **Entrega:** solo manda el material, sin vender. Pásale el enlace (por ejemplo, un Drive compartido con enlace) y el texto del mensaje.
   - **Venta:** el setter pregunta qué quiere construir y sigue el camino hacia la llamada o la VSL.
+- **El setter entiende el video antes de hablar.** Cuando alguien llega por la palabra clave de un video, el setter lee el texto de la publicación y transcribe el video (una sola vez por video) para saber qué tipo de personas están llegando, qué se les prometió y qué dolores traen. Así el primer mensaje habla de lo que vieron, no es genérico. Por eso conviene que **en el video digas claramente qué vas a dar a quien comente** y que el texto del post lo repita.
 - **Usa una palabra corta y fácil de escribir** (GUÍA, IA, PLAN). Las palabras largas o con tilde se escriben de muchas formas. El setter ignora mayúsculas y tildes, pero mientras más simple, mejor.
 - **Instagram solo deja responder por DM a comentarios de menos de 7 días.** Si avisas tarde de un video viejo, a esos comentarios hay que escribirles a mano: Claude te deja la lista.
 - **Instagram solo deja escribir por la API dentro de las 24 horas siguientes al último mensaje de la persona.** Por eso algunos recordatorios no se pueden enviar solos. Cuando pasa, el setter te deja una **tarea con fecha** para que lo mandes tú.

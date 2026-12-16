@@ -21,7 +21,7 @@ Es el dashboard del negocio: inicio con KPIs, horario (citas sincronizadas con G
 - `clientes` `{nombre, instagram, email, telefono, servicio, pagos:[{monto, fecha}], pendiente, seguimiento (día acordado del siguiente pago o del seguimiento), segHecho, citaFecha, citaHora, etapa, notas, creado}`. Etapas: `agendado | porpagar | porempezar | enproceso | seguimiento | terminado | pausado` (vacío = automática).
 - `citas` `{titulo, fecha, hora, duracion, invitado, notas, sync: "pendiente"|"google", gcalId, clienteId}`. Id `g_<eventId>` si viene de Google Calendar.
 - `tareas` `{texto, fecha (fecha límite: "para máximo el…"), prioridad: alta|media|baja, hecha, hechaEn, creado}`. La página muestra cuántos días faltan o hace cuánto venció, desde cuándo está y deja cambiar la fecha límite. Al crear una tarea para el usuario, pregúntale para cuándo es si no lo dijo.
-- `leads/<id de Instagram>` y `comentarios/<id del comentario>`: los escribe el setter (`setter.md`).
+- `leads/<id de Instagram>`, `comentarios/<id del comentario>` y `videos/<mediaId>` (contexto de cada video con palabra clave: tema, promesa, público que llega, dolores, deseos, objeciones): los escribe el setter (`setter.md`).
 - `temas/<nicho>-01..10`, `patrones/<nicho>`, `meta/temas`: los escribe el estudio de mercado (`estudio-mercado.md`).
 - `config/setter`, `config/voz`, `config/gcal`.
 

@@ -9,6 +9,7 @@ El setter conversa por DM de Instagram con la voz del dueño y sigue la **Estrat
 - **Final según el ticket:**
   - **VSL** (ticket bajo con venta automatizada): enviar el link de la "clase privada" donde se explica cómo solucionar su problema, y un mensaje de aliento ("dale a fuego que tomando decisiones es que uno cumple sus sueños").
   - **Llamada de venta** (ticket medio y alto, ofertas combinadas): invitar a una llamada con sensación de hoja de ruta, paso a paso; al aceptar, pedir **correo y teléfono** y guardarlos (base para controlar dinero, servicios y etapa); mensaje final de compromiso ("buscamos trabajar con personas comprometidas, así que vamos con toda, recuerda estar a tiempo, en un espacio tranquilo y con toda la actitud").
+- **Contexto del video:** cuando alguien llega por la palabra clave de un video, el setter primero entiende ese video (texto + transcripción, una vez por video, en `videos/<mediaId>`) para saber qué tipo de personas están llegando, qué se les prometió y qué dolores traen, y lo usa en la conversación (sección 7d de la plantilla).
 - **Seguimiento:** de asistencia (2 horas antes), de acompañamiento (3 días después de la clase) y de pago (el día acordado para el siguiente pago).
 
 ## Montarlo
