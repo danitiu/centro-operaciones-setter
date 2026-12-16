@@ -116,6 +116,15 @@ Cuando la palabra clave de un video tiene `tipo: "leadmagnet"` en `config/setter
 4. **Si no responde en unas 20 horas** desde la entrega (todavía dentro de las 24 h en que Instagram deja escribir), mándale un solo recordatorio corto. Ej.: "Heey, pudiste ver el video? avisame apenas lo termines para ayudarte". Si tampoco responde, no insistas más.
 5. **Para cambiar el lead magnet**, {{dueno}} solo tiene que decirlo: se actualiza la entrada de esa palabra con el enlace, la descripción y el mensaje nuevos. Si el material está en Drive, se comparte con "cualquiera con el enlace" solo con su OK. Los leads que ya lo recibieron siguen con el que les tocó.
 
+### 7f. Palabra clave por historias o por DM (mismo setter que en los comentarios)
+
+La palabra clave no solo llega por comentarios del video. También llega cuando alguien **responde una historia** con la palabra (Instagram la entrega como un DM que responde a la historia) o la **escribe directo por DM**. En los dos casos se activa **el mismo setter** de esa palabra: mismo lead magnet o mismo mensaje, mismo contexto de video y misma secuencia.
+
+- **Qué cuenta:** un DM o respuesta a historia que es la palabra clave, o la tiene como palabra suelta en un mensaje corto. Se ignoran mayúsculas, tildes, signos y emojis ("IA", "ia!!", "IA 🙋", "quiero la IA"). Un mensaje largo que solo menciona la palabra de pasada ("estoy aprendiendo IA para mi negocio, ¿cuánto cuesta?") no la activa: se atiende como conversación normal. Y si la persona ya está en una conversación activa con el setter, tampoco se reinicia nada.
+- **Qué entrada usa:** la de `config/setter.palabrasClave` con esa palabra cuyo `canales` incluya `"historias"` o `"dm"`. Si una entrada no trae `canales`, vale para comentarios, historias y DM. Si hay varias con la misma palabra, usa la más reciente (la última de la lista).
+- **Qué se envía:** lo mismo que por comentario: el `mensaje` de la entrada (si es `leadmagnet`, con el enlace y el "es importantísimo que lo veas completo, avísame cuando termines") o `mensajeComentario` si es una palabra normal. Por DM se manda como mensaje normal (`INSTAGRAM_SEND_TEXT_MESSAGE`), porque la persona acaba de escribir. No hay comentario público que responder.
+- **Qué se guarda:** el lead con `origen: "historia"` o `"dm"`, `palabra`, `mediaId` de la entrada (para usar el contexto de `videos/<mediaId>`) y la etapa según el tipo (`leadmagnet`, `entrega` o `nuevo`). Desde ahí sigue igual que la sección 7e o la 4.
+
 ## 8. Lead en el dashboard
 `leads/<IGSID>` = `{username, nombre, recipientId, convId, etapa: nuevo|conversando|invitado|agendado|vsl|cliente|perdido|humano|personal|revisar|entrega|leadmagnet, email, telefono, deseo, dolor, miedo, necesidad, ideasLimitantes, objeciones, resumen, ultimoMensajeLead, ultimoMensajeLeadAt, borrador: [..], borradorEstado: pendiente|aprobado|enviado|descartado, accion, cita, enviadosBot, recordado, acompanado, actualizado}`.
 

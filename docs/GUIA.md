@@ -121,6 +121,7 @@ No necesitas saber programar. A Claude le hablas normal, en español, y él hace
   - **Solo entrega:** manda el material y no vende nada. Pásale el enlace (por ejemplo, un Drive compartido con enlace) y el texto del mensaje.
   - **Venta directa:** el setter pregunta qué quiere construir y sigue el camino hacia la llamada o la VSL.
 - **El setter entiende el video antes de hablar.** Cuando alguien llega por la palabra clave de un video, el setter lee el texto de la publicación y transcribe el video (una sola vez por video) para saber qué tipo de personas están llegando, qué se les prometió y qué dolores traen. Así el primer mensaje habla de lo que vieron, no es genérico. Por eso conviene que **en el video digas claramente qué vas a dar a quien comente** y que el texto del post lo repita.
+- **La palabra también funciona en historias y por DM.** Si alguien responde una historia con la palabra, o te la escribe directo por mensaje, se activa el mismo setter que con los comentarios. Si quieres que una palabra funcione solo en comentarios, díselo a Claude.
 - **Usa una palabra corta y fácil de escribir** (GUÍA, IA, PLAN). Las palabras largas o con tilde se escriben de muchas formas. El setter ignora mayúsculas y tildes, pero mientras más simple, mejor.
 - **Instagram solo deja responder por DM a comentarios de menos de 7 días.** Si avisas tarde de un video viejo, a esos comentarios hay que escribirles a mano: Claude te deja la lista.
 - **Instagram solo deja escribir por la API dentro de las 24 horas siguientes al último mensaje de la persona.** Por eso algunos recordatorios no se pueden enviar solos. Cuando pasa, el setter te deja una **tarea con fecha** para que lo mandes tú.
@@ -162,6 +163,7 @@ Son las que hacen que todo funcione solo:
 | Arrancar desde cero | «Empieza la configuración de centro-operaciones-setter» |
 | Avisar de un video con palabra clave | «El reel de hoy tiene la palabra clave PLAN y lleva a venta» |
 | Lead magnet antes de agendar | «El reel de hoy tiene la palabra IA: primero entrega este video <enlace> y después busca agendar» |
+| Promocionar la palabra en historias | «Voy a subir historias pidiendo que respondan IA: que active el mismo setter del reel» |
 | Cambiar el lead magnet | «Desde hoy, el lead magnet de la palabra IA es esta guía: <enlace>» |
 | Entregar un material sin vender | «En el último video la palabra es GUÍA y solo se entrega este PDF: <enlace>, sin vender nada» |
 | Dejar de entregar un material | «Ya no envíes más la guía y quita esa palabra clave» |
