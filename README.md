@@ -27,6 +27,9 @@ Claude descarga el repositorio, te pide permiso para instalar, revisa tus conexi
 ```
 Luego escribe: `Empieza la configuración de centro-operaciones-setter`.
 
+## Guía de uso
+Lee **[docs/GUIA.md](docs/GUIA.md)**: qué hace cada parte, consejos prácticos y frases útiles para hablarle a Claude.
+
 ## Qué necesitas
 - **Claude Code** con tu cuenta de claude.ai. El dashboard usa los artifacts con base de datos de claude.ai.
 - **Una cuenta de Instagram profesional** (de empresa o de creador), conectada por Composio. La conexión la haces tú.
@@ -42,6 +45,7 @@ Luego escribe: `Empieza la configuración de centro-operaciones-setter`.
 
 ## Estructura
 ```
+docs/GUIA.md                     tutorial: qué hace cada cosa y consejos prácticos
 INSTALAR.md                      pasos que sigue Claude para instalar y arrancar
 instalar.ps1 / instalar.sh       copian la skill y, con la opción del estudio, instalan las herramientas
 skills/centro-operaciones-setter/
