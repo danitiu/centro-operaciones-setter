@@ -29,5 +29,6 @@ El setter conversa por DM de Instagram con la voz del dueño y sigue la **Estrat
 6. **Encender / apagar:** "enciende el setter" = `config/setter.activo: true` + tarea `enabled: true` + correr un ciclo ya. "Apágalo" = `activo: false` + `enabled: false`. Modo `auto` solo cuando el dueño lo pida.
 
 ## Límites de Instagram que hay que explicar
+- Los audios de voz no llegan por la API (aparecen como mensaje vacío "no compatible"). El setter pide con una excusa corta que lo escriban (sección 7g de la plantilla) y, si insisten con audios, se los deja marcados al dueño.
 - La API solo deja escribir dentro de las 24 horas siguientes al último mensaje de la persona. Por eso los recordatorios y seguimientos a gente que no ha escrito hace días pueden fallar: el setter los deja como **tarea con fecha límite** en el dashboard para que el dueño los mande a mano.
 - La respuesta privada a un comentario solo funciona si el comentario tiene menos de 7 días.
